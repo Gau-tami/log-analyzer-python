@@ -2,31 +2,32 @@
 
 ## Overview
 
-A command-line log analysis tool built with Python that parses log files, extracts structured data, and generates meaningful summaries.
+A command-line log analysis tool built using Python to parse log files, extract structured information, and generate analytical reports. The application supports log filtering, statistical summaries, and error pattern analysis.
 
 ---
 
 ## Features
 
-* Parse log files using regex(regular expressions)
-* Extract timestamp, log level, and message
-* Filter logs by level (INFO, WARNING, ERROR)
+* Parse log files using regular expressions (regex)
+* Extract structured data (timestamp, log level, message)
+* Filter logs by severity (INFO, WARNING, ERROR, ALL)
 * Generate summary statistics with percentage distribution
-* Identify most frequent error message (pattern detection)
-* Display structured and formatted analysis report
-* Handles invalid files and input errors
+* Identify most frequent error messages using frequency analysis
+* Handle invalid file paths and incorrect inputs gracefully
 
 ---
 
 ## Project Structure
 
+```id="la_struct"
 log_analyzer/
 │
-├── main.py        # CLI and integration
-├── parser.py      # Log parsing logic
-├── analyzer.py    # Data analysis
+├── main.py        # CLI interface and orchestration
+├── parser.py      # Log parsing using regex
+├── analyzer.py    # Data analysis and reporting
 ├── sample.log     # Sample input file
 └── README.md
+```
 
 ---
 
@@ -34,11 +35,11 @@ log_analyzer/
 
 ### Parsing
 
-Uses regular expressions to extract:
+* Uses regular expressions to extract:
 
-* Timestamp
-* Log level
-* Message
+  * Timestamp
+  * Log level
+  * Message
 
 ---
 
@@ -48,22 +49,23 @@ Generates:
 
 * Total log count
 * Count of each log level
-* Error message extraction
+* Percentage distribution of logs
+* Most frequent error message
 
 ---
 
 ## Example Output
 
---- Log Summary ---
-Total Logs: 6
-INFO: 2
-WARNING: 2
-ERROR: 2
+```id="la_output"
+===== LOG ANALYSIS REPORT =====
+Total Entries: 6
+Errors: 2 (33.33%)
+Warnings: 2 (33.33%)
+Info: 2 (33.33%)
 
-Error Messages:
-
-1. Failed to connect to database
-2. Timeout occurred
+Top Error:
+Timeout occurred (2 occurrences)
+```
 
 ---
 
@@ -71,9 +73,9 @@ Error Messages:
 
 * Regular Expressions (Regex)
 * File Handling
-* Data Processing
+* Data Processing and Analysis
 * Modular Code Design
-* Error Handling
+* Input Validation and Error Handling
 
 ---
 
@@ -87,4 +89,4 @@ Error Messages:
 
 ## Author
 
-[Your Name]
+Gautami Poojari
